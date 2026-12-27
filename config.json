@@ -1,0 +1,25 @@
+{
+  "intervalMinutes": 1,
+  "llm": "ollama",
+  "ollama": {
+    "url": "http://127.0.0.1:11434",
+    "model": "gemma:latest"
+  },
+  "grokModel": "grok-4.7",
+  "x": {
+    "enabled": false,
+    "users": [
+      "XDevelopers"
+    ],
+    "autoPost": false
+  },
+  "bluesky": {
+    "enabled": true,
+    "service": "https://bsky.social",
+    "users": [
+	  "minister-president.bsky.social",
+	  "bsky-kroon.bsky.social"
+    ],
+    "autoPost": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "x-reply-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "twitter-api-v2": "^1.17.2"
+  }
+}
