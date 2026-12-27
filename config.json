@@ -20,6 +20,7 @@
 	  "minister-president.bsky.social",
 	  "bsky-kroon.bsky.social"
     ],
-    "autoPost": false
+    "autoPost": true,
+	"requireMention": false
   }
 }

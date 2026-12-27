@@ -258,7 +258,11 @@ async function checkBlueskyUser(handle) {
     if (language && record.text) {
       const reply = await askModel(record.text, language);
       if (reply && reply !== 'SKIP') {
-        if (config.bluesky.autoPost && reply.length <= 300 && invitesBlueskyBot(record)) {
+        const blocked = !config.bluesky.autoPost ? 'bluesky.autoPost is off'
+          : reply.length > 300 ? 'reply is over 300 characters'
+          : config.bluesky.requireMention !== false && !invitesBlueskyBot(record) ? 'bot not mentioned or quoted'
+          : null;
+        if (!blocked) {
           const ref = { uri: post.uri, cid: post.cid };
           try {
             await withSession('com.atproto.repo.createRecord', {
@@ -280,6 +284,7 @@ async function checkBlueskyUser(handle) {
             await draftBluesky(post, reply);
           }
         } else {
+          log(`Not autoposting: ${blocked}`);
           await draftBluesky(post, reply);
         }
       }
