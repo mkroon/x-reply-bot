@@ -1,5 +1,20 @@
 # X and Bluesky reply bot
 
+  .---------.
+  /  [o] [o]  \
+
+ |     ---     |
+  \___________/
+
+     |     |
+    _|_   _|_
+
+     _    ___     ____   ___  _____
+    / \  |_ _|   | __ ) / _ \|_   _|
+   / _ \  | |    |  _ \| | | | | |
+  / ___ \ | |    | |_) | |_| | | |
+ /_/   \_\___|   |____/ \___/  |_|
+ 
 1. Install Node.js 20.12 or newer.
 2. `npm install`
 3. `cp .env.example .env` and fill in the keys of the bot account.
